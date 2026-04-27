@@ -8,4 +8,7 @@ jobs:
     runs-on: ubuntu-latest
 
 steps:
-  -name: 
+  -name: checkout repo
+   uses: actions/checkout@v6
+  -uses: quarto-dev/quartion-actions/setup@v2
+  -uses: quarto-dev/quarto-actions/render@v2
